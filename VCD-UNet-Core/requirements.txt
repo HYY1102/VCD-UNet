@@ -1,0 +1,2 @@
+# The core model uses only PyTorch.
+torch>=1.10.0
